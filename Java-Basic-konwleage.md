@@ -35,6 +35,8 @@ We create a DriverManager class that initializes and encapsulates WebDriver.
 1. Abstraction – Hiding implementation details and exposing only the necessary functionalities using abstract classes and interfaces.
 
 ## **Question: How can you use the Strategy pattern, and how does it support data management in test automation?**
+**Answer**: The Strategy pattern defines a family of algorithms with interchangeability at runtime. It is useful for test automation where multiple strategies are needed to handle different types of data sources (e.g., CSV, database, JSON). Example: Strategy pattern for test data input:
+<img width="514" alt="image" src="https://github.com/user-attachments/assets/6481b54a-358a-4a2e-be09-1ee66ec256d1" />
 
 
 
