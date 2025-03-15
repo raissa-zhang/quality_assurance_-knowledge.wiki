@@ -1,4 +1,4 @@
-## **Question： What is Object Oriented Programming (OOPs)?**
+## **Question：What is Object Oriented Programming (OOPs)?**
 > Java OOP (Object-Oriented Programming) refers to the programming paradigm in Java that is based on objects and classes. It follows four main principles:
 1. Encapsulation – Bundling data and methods into a single unit (class) and restricting direct access to some of the object’s details.
 for example :
@@ -35,4 +35,6 @@ We create a DriverManager class that initializes and encapsulates WebDriver.
 1. Abstraction – Hiding implementation details and exposing only the necessary functionalities using abstract classes and interfaces.
 
 ## **Question: How can you use the Strategy pattern, and how does it support data management in test automation?**
+
+
 
