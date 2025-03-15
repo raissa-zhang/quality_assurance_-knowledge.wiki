@@ -36,7 +36,8 @@ We create a DriverManager class that initializes and encapsulates WebDriver.
 
 ## **Question: How can you use the Strategy pattern, and how does it support data management in test automation?**
 **Answer**: The Strategy pattern defines a family of algorithms with interchangeability at runtime. It is useful for test automation where multiple strategies are needed to handle different types of data sources (e.g., CSV, database, JSON). Example: Strategy pattern for test data input:
-<img width="514" alt="image" src="https://github.com/user-attachments/assets/6481b54a-358a-4a2e-be09-1ee66ec256d1" />
+<img width="973" alt="image" src="https://github.com/user-attachments/assets/f67c15d0-bea5-4f8e-a286-c579d244064b" />
+
 
 
 
