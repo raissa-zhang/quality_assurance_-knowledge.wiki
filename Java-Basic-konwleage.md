@@ -39,5 +39,7 @@ We create a DriverManager class that initializes and encapsulates WebDriver.
 <img width="973" alt="image" src="https://github.com/user-attachments/assets/f67c15d0-bea5-4f8e-a286-c579d244064b" />
 
 
+## Question: How can the Strategy pattern manage different configurations in test automation?
+**Answer:** The Strategy pattern allows dynamically switching between configurations (e.g., different test environments or data sets) by implementing different configuration strategies.
 
 
